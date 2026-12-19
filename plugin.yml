@@ -1,0 +1,18 @@
+name: SatoPlugin
+version: 1.0.0
+main: com.sato.SatoPlugin
+api-version: '1.21'
+author: SatoDev
+description: /sato komutu ile ekstra detaylı, merdivenli, yürünebilir orta boy şato inşa eder.
+
+commands:
+  sato:
+    description: Ekstra detaylı merdivenli şato kurar veya geri alır.
+    usage: /sato [kur|sil]
+    aliases: [castle, kale]
+    permission: sato.use
+
+permissions:
+  sato.use:
+    description: /sato komutunu kullanma izni.
+    default: op
